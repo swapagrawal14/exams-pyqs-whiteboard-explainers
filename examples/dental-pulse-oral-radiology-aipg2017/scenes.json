@@ -1,0 +1,65 @@
+[
+ {
+  "q": "intro",
+  "vo": "Dental Pulse Volume three, Oral Radiology. AIPG twenty-seventeen के सारे बयालीस questions, book खोल के, एक एक करके solve करेंगे। Trap क्यों गलत है, वो भी। चलो शुरू!",
+  "cap": "Dental Pulse Volume 3, Oral Radiology. AIPG 2017 ke saare 42 questions, book khol ke, ek ek karke solve karenge. Trap kyun galat hai, woh bhi. Chalo shuru!",
+  "action": "Book header strip slides in on the left; hand draws the X-ray tube head and hand-letters '42 questions, A to Z'; red ring round AIPG 2017",
+  "chapter": "Intro"
+ },
+ {
+  "q": "02",
+  "vo": "Question two. What is bremsstrahlung radiation? चारों options physics के processes हैं, पर brems सिर्फ एक है।",
+  "cap": "Question 2. What is bremsstrahlung radiation? Chaaron options physics ke processes hain, par brems sirf ek hai.",
+  "action": "Q2 book crop slides in; yellow highlighter swipes under the stem as it is read; hand writes 'Q2' and 'Bremsstrahlung' on the board",
+  "chapter": "Q2 Bremsstrahlung"
+ },
+ {
+  "q": "02",
+  "vo": "Bremsstrahlung, German word, मतलब braking radiation. Tube में high speed electron tungsten target से टकराता है।",
+  "cap": "Bremsstrahlung, German word, matlab braking radiation. Tube mein high speed electron tungsten target se takrata hai.",
+  "action": "Hand writes '= braking radiation'; tungsten atom is drawn and coloured; a blue electron arrow is drawn flying in from the left"
+ },
+ {
+  "q": "02",
+  "vo": "Nucleus के पास से गुज़रते ही positive charge उसे खींच लेता है। Electron मुड़ जाता है, और slow हो जाता है। जो speed गई, वो energy X-ray photon बन के निकलती है।",
+  "cap": "Nucleus ke paas se guzarte hi positive charge use kheench leta hai. Electron mud jaata hai, aur slow ho jaata hai. Jo speed gayi, woh energy X-ray photon ban ke nikalti hai.",
+  "action": "Electron path bends round the nucleus; electron character skids (brakes); red X-ray squiggle shoots out of the bend"
+ },
+ {
+  "q": "02",
+  "vo": "तो answer B: decelerated या braked electrons. Option A, shell jumping, वो characteristic radiation है। Option C, light से electron निकलना, वो photoelectric effect है।",
+  "cap": "To answer B: decelerated ya braked electrons. Option A, shell jumping, woh characteristic radiation hai. Option C, light se electron nikalna, woh photoelectric effect hai.",
+  "action": "Red ring + tick on option b in the book; red X strikes option a then option c as each trap is named, with a label on the board"
+ },
+ {
+  "q": "02",
+  "vo": "Trick याद रखो: Brems, यानी brake मारो, X-ray निकलो!",
+  "cap": "Trick yaad rakho: Brems, yaani BRAKE maaro, X-ray niklo!",
+  "action": "Electron character slams the brakes; the trick line is hand-lettered in red under it"
+ },
+ {
+  "q": "03",
+  "vo": "Question three. Position distance rule. चारों options में six feet same है, तो असली खेल angle का है।",
+  "cap": "Question 3. Position distance rule. Chaaron options mein 6 feet same hai, toh asli khel angle ka hai.",
+  "action": "Q3 book crop replaces Q2; highlighter on the stem, then yellow boxes on each angle range",
+  "chapter": "Q3 Position distance rule"
+ },
+ {
+  "q": "03",
+  "vo": "ऊपर से देखो: patient का सिर, tube यहाँ। Central ray सीधा आगे जाती है। Operator को कम से कम six feet दूर, और central ray से ninety से one-thirty-five degree के बीच खड़ा होना है।",
+  "cap": "Upar se dekho: patient ka sir, tube yahan. Central ray seedha aage jaati hai. Operator ko kam se kam 6 feet door, aur central ray se 90 se 135 degree ke beech khada hona hai.",
+  "action": "Top-view head is drawn, tube head drawn at the cheek, central ray line drawn, 90 and 135 degree lines drawn and the safe wedge coloured, 6 ft arrow drawn, operator drawn inside the wedge"
+ },
+ {
+  "q": "03",
+  "vo": "क्यों? इस zone में scatter सबसे कम पहुँचता है, और patient का सिर खुद shield बन जाता है। Answer A.",
+  "cap": "Kyun? Is zone mein scatter sabse kam pahunchta hai, aur patient ka sir khud shield ban jaata hai. Answer A.",
+  "action": "Scatter arrows bounce out the front and back of the head and miss the wedge; ring + tick on option a in the book"
+ },
+ {
+  "q": "03",
+  "vo": "Trick: six feet की दूरी, ninety से one-thirty-five ज़रूरी!",
+  "cap": "Trick: 6 feet ki doori, 90 se 135 zaroori!",
+  "action": "Trick line hand-lettered under the diagram; end card 'Dr. Swapnil Agrawal' writes on"
+ }
+]

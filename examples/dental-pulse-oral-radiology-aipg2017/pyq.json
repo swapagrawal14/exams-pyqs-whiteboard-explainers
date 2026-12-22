@@ -1,0 +1,34 @@
+{
+ "title": "Dental Pulse Vol-3 Oral Radiology PYQs, Part 1: AIPG 2017 (sample)",
+ "book": {
+  "header": "Dental Pulse Vol-3  ·  Oral Radiology PYQs",
+  "name": "Dental Pulse Vol-3",
+  "subject": "Oral Radiology"
+ },
+ "board_title": "DP Vol-3 PYQs",
+ "paper": "AIPG 2017",
+ "part": 1,
+ "total_questions": 42,
+ "end_card": "Dr. Swapnil Agrawal",
+ "language": "hi",
+ "voice": {
+  "provider": "cartesia",
+  "model": "sonic-latest",
+  "voice_id_env": "CARTESIA_VOICE_ID",
+  "api_version": "2024-11-13"
+ },
+ "drawings": [
+  "tube",
+  "atom",
+  "electron_brake",
+  "head_top",
+  "operator"
+ ],
+ "music_mood": "calm",
+ "lufs": -14,
+ "look": {
+  "character": "none on camera; the marker hand is the teacher; a small electron character acts in Q2",
+  "type": "Patrick Hand hand-lettered by the tip for board text; Permanent Marker for Q numbers and the trick line",
+  "camera": "locked split frame; the book card slides in per question"
+ }
+}

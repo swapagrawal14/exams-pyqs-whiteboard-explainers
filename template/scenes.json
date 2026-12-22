@@ -1,0 +1,40 @@
+[
+ {
+  "q": "intro",
+  "vo": "<Book> <subject>. <Exam year> के सारे <N> questions, book खोल के, एक एक करके solve करेंगे। चलो शुरू!",
+  "cap": "<Book> <subject>. <Exam year> ke saare <N> questions, book khol ke, ek ek karke solve karenge. Chalo shuru!",
+  "action": "Header strip slides in on the left; hand writes the book title and '<N> questions' on the board; red ring round the exam year",
+  "chapter": "Intro"
+ },
+ {
+  "q": "01",
+  "vo": "Question one. <stem, short>. <think-aloud: what the options have in common>.",
+  "cap": "Question 1. <stem, short>. <think-aloud: what the options have in common>.",
+  "action": "Q1 book crop slides in; yellow highlighter reads the stem; hand writes 'Q1 · <topic>' on the board",
+  "chapter": "Q1 <topic>"
+ },
+ {
+  "q": "01",
+  "vo": "<why the right answer is right, drawn on the board>",
+  "cap": "<why the right answer is right, drawn on the board>",
+  "action": "Hand draws <diagram> and labels it, one red accent on the key part"
+ },
+ {
+  "q": "01",
+  "vo": "तो answer <X>. Option <Y>, <one-line reason>. Option <Z>, <one-line reason>.",
+  "cap": "To answer <X>. Option <Y>, <one-line reason>. Option <Z>, <one-line reason>.",
+  "action": "Red band + ring + tick on option <X> in the book and a ring on the key strip; red X on <Y> then <Z> as each is named"
+ },
+ {
+  "q": "01",
+  "vo": "Trick याद रखो: <one desi line>!",
+  "cap": "Trick yaad rakho: <one desi line>!",
+  "action": "Trick line hand-lettered in red under the diagram"
+ },
+ {
+  "q": "outro",
+  "vo": "<Exam year> के सारे questions done. अगले part में <next paper>. Revise करते रहो!",
+  "cap": "<Exam year> ke saare questions done. Agle part mein <next paper>. Revise karte raho!",
+  "action": "Hand ticks '<Exam year> done', writes 'Next: <next paper>'; end card name written by the red hand"
+ }
+]

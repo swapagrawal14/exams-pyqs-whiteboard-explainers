@@ -1,0 +1,43 @@
+{
+ "title": "<Book> <Subject> PYQs, Part <N>: <Paper/Year>",
+ "book": {
+  "header": "<Book Vol>  ·  <Subject> PYQs",
+  "name": "<Book Vol>",
+  "subject": "<Subject>"
+ },
+ "board_title": "<Short book name> PYQs",
+ "paper": "<Exam Year>",
+ "part": 1,
+ "total_questions": 40,
+ "end_card": "Your Name",
+ "language": "hi",
+ "voice": {
+  "provider": "cartesia",
+  "model": "sonic-latest",
+  "voice_id_env": "CARTESIA_VOICE_ID",
+  "api_version": "2024-11-13"
+ },
+ "drawings": [
+  "<raw drawing names in raw/ to key into img/>"
+ ],
+ "layout": {
+  "split_x": 948,
+  "board_x0": 990,
+  "counter_xy": [
+   1645,
+   22
+  ]
+ },
+ "hands": {
+  "board": "marker-wheatish",
+  "book": "redmarker-wheatish-sleeve"
+ },
+ "colors": {
+  "ink": "#1A1A1A",
+  "accent": "#D62828",
+  "accent2": "#1E5AA8",
+  "highlighter": "#FFD84D"
+ },
+ "music_mood": "calm",
+ "lufs": -14
+}

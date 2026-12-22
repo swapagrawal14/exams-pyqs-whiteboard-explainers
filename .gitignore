@@ -1,0 +1,34 @@
+# renders and media (never commit)
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.passport.json
+chunks/
+shots/
+vo/
+sfx/
+music.wav
+final_audio.wav
+video_only.mp4
+# per-part generated files
+project.json
+timing.json
+words.json
+sfx_events.json
+animation_plan.json
+captions.ass
+captions.srt
+chapters.ffmeta
+chapters.txt
+# book page photos and raw art are the user's (copyrighted pages never go in the repo)
+book/
+raw/
+parts/
+# secrets
+.env
+*.env
+voices.env
+# python
+__pycache__/
+*.pyc
